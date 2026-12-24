@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "hobbist",
-  "generatedAt": "2026-12-24T14:46:17Z",
+  "generatedAt": "2026-12-24T15:14:58Z",
   "products": [
     {
       "id": "com.qingaudio.qqmanager",
@@ -195,6 +195,89 @@
                   "repo": "Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release",
                   "tag": "v1.8.47",
                   "asset": "QQ-ChainScope-1.8.47-Windows-x64-Setup.exe",
+                  "auto_install": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "com.qingaudio.qqdaddy",
+      "name": "QQ Daddy",
+      "description": "Agent tools for offline project editing, DAW control and Cubase mixdown checks.",
+      "homepage": "https://github.com/Qing-Audio/QQ-Daddy-Release",
+      "channels": {
+        "stable": {
+          "version": "1.4.40",
+          "releasedAt": "2026-12-22T22:09:37Z",
+          "notes": "https://github.com/Qing-Audio/QQ-Daddy-Release/releases/tag/v1.4.40",
+          "artifacts": {
+            "darwin-universal": {
+              "size": 14828026,
+              "sha256": "e7f10f439a76ce31f267935516e4025883247d8ffb2a86967ca83547d84ddd83",
+              "kind": "zip",
+              "install": {
+                "type": "archive"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/QQ-Daddy-Release",
+                  "tag": "v1.4.40",
+                  "asset": "QQ-Daddy-macOS-universal2-Plugin-1.4.38.zip",
+                  "auto_install": true
+                }
+              ]
+            },
+            "darwin-arm64": {
+              "size": 7313524,
+              "sha256": "423d42c48f79345c494004dd558c9b2121f616115a5d45e4e9535984e638519e",
+              "kind": "zip",
+              "install": {
+                "type": "archive"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/QQ-Daddy-Release",
+                  "tag": "v1.4.40",
+                  "asset": "QQ-Daddy-macOS-arm64-Plugin-1.4.38.zip",
+                  "auto_install": true
+                }
+              ]
+            },
+            "darwin-x64": {
+              "size": 7747655,
+              "sha256": "89519311f4ae8f86f1332f133850a5628b999cea871d1066a8aeb49f68c72962",
+              "kind": "zip",
+              "install": {
+                "type": "archive"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/QQ-Daddy-Release",
+                  "tag": "v1.4.40",
+                  "asset": "QQ-Daddy-macOS-x86_64-Plugin-1.4.38.zip",
+                  "auto_install": true
+                }
+              ]
+            },
+            "windows-x64": {
+              "size": 6758132,
+              "sha256": "3fa64fcb6337962cfb9ffbfb9df93aad63b8d85c9a87af7d6751a939b4d8ec9d",
+              "kind": "zip",
+              "install": {
+                "type": "archive"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/QQ-Daddy-Release",
+                  "tag": "v1.4.40",
+                  "asset": "QQ-Daddy-Windows-x64-Plugin-1.4.38.zip",
                   "auto_install": true
                 }
               ]

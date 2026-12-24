@@ -21,6 +21,12 @@ pointing at GitHub Release assets with SHA-256 verification).
 | `com.qingaudio.qqhost` | `Qing-Audio/QQHost-Release` | `v1.5.26` |
 | `com.qingaudio.supercompression` | `Qing-Audio/QQ-Super-Compression-Series-Release` | `v1.5.13` |
 | `com.qingaudio.chainscope` | `Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release` | `v1.8.47` |
+| `com.qingaudio.qqdaddy` | `Qing-Audio/QQ-Daddy-Release` | `v1.4.40` *(private repo; draft with assets)* |
+
+> Note: `Qing-Audio/QQ-Daddy-Release` is currently private and releases newer
+> than `v1.4.40` (up to `v1.5.15`) have no uploaded GitHub Release assets.
+> Anonymous downloads in `qing-access` require making the repo public and
+> attaching release assets to a published tag.
 
 ## Updating a release
 
