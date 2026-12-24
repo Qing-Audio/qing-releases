@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "edition": "hobbist",
+  "generatedAt": "2026-12-24T14:46:17Z",
+  "products": [
+    {
+      "id": "com.qingaudio.qqmanager",
+      "name": "QQ Manager",
+      "description": "Manage audio apps and plug-ins on Windows and macOS.",
+      "homepage": "https://github.com/Qing-Audio/QQManager-Release",
+      "channels": {
+        "stable": {
+          "version": "1.0.36",
+          "releasedAt": "2026-12-17T21:11:37Z",
+          "notes": "https://github.com/Qing-Audio/QQManager-Release/releases/tag/v1.0.36",
+          "artifacts": {
+            "darwin-universal": {
+              "size": 7552950,
+              "sha256": "6d38c8840915d7200f42d1d0a7a79d972177287ca4986b6557e97f3f78532355",
+              "kind": "dmg",
+              "install": {
+                "type": "app-bundle"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/QQManager-Release",
+                  "tag": "v1.0.36",
+                  "asset": "QQManager-1.0.36-macOS-Universal.dmg",
+                  "auto_install": true
+                }
+              ]
+            },
+            "windows-x64": {
+              "size": 5891072,
+              "sha256": "b2ef2389b1a61acaac3b4a12ce634d690218b17746a0879394d253810f418682",
+              "kind": "exe",
+              "install": {
+                "type": "exe-silent",
+                "args": []
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/QQManager-Release",
+                  "tag": "v1.0.36",
+                  "asset": "QQManager-1.0.36-Windows-x64.exe",
+                  "auto_install": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "com.qingaudio.qqhost",
+      "name": "QQ Host",
+      "description": "DAW effects hosting on Windows/macOS and standalone Windows live mixer rack.",
+      "homepage": "https://github.com/Qing-Audio/QQHost-Release",
+      "channels": {
+        "stable": {
+          "version": "1.5.26",
+          "releasedAt": "2026-12-22T23:15:38Z",
+          "notes": "https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.5.26",
+          "artifacts": {
+            "darwin-universal": {
+              "size": 103827872,
+              "sha256": "dc6b50baee7ad837cb610c6c976c8aa63025b24401454fd514ff8422e06b6fd5",
+              "kind": "pkg",
+              "install": {
+                "type": "package"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/QQHost-Release",
+                  "tag": "v1.5.26",
+                  "asset": "QQ.Host.Suite.1.5.26.macOS.Universal.Setup.pkg",
+                  "auto_install": true
+                }
+              ]
+            },
+            "windows-x64": {
+              "size": 33187233,
+              "sha256": "8e864a1ea87fd51a9ea9635e5069a08bc51effec6fb9195eb2377e73bd2bce97",
+              "kind": "exe",
+              "install": {
+                "type": "exe-silent",
+                "args": []
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/QQHost-Release",
+                  "tag": "v1.5.26",
+                  "asset": "QQ.Host.Suite.1.5.26.Windows.x64.Setup.exe",
+                  "auto_install": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "com.qingaudio.supercompression",
+      "name": "QQ Super Compression Series",
+      "description": "Broadband compressor, clipper, limiter and five-band multiband dynamics plug-ins.",
+      "homepage": "https://github.com/Qing-Audio/QQ-Super-Compression-Series-Release",
+      "channels": {
+        "stable": {
+          "version": "1.5.13",
+          "releasedAt": "2026-12-20T18:53:45Z",
+          "notes": "https://github.com/Qing-Audio/QQ-Super-Compression-Series-Release/releases/tag/v1.5.13",
+          "artifacts": {
+            "darwin-universal": {
+              "size": 55211228,
+              "sha256": "847431a62e313d353381aa2960d0838068a6259db36a7bb8d32afa0d9230b1e8",
+              "kind": "pkg",
+              "install": {
+                "type": "package"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/QQ-Super-Compression-Series-Release",
+                  "tag": "v1.5.13",
+                  "asset": "QQ-Super-Compression-Series-1.5.13-macOS-Universal-Setup.pkg",
+                  "auto_install": true
+                }
+              ]
+            },
+            "windows-x64": {
+              "size": 13433686,
+              "sha256": "1e664e35cbcb1149a2326278ab38bf73e8e807469975fe5b4c3e000f9616af40",
+              "kind": "exe",
+              "install": {
+                "type": "exe-silent",
+                "args": []
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/QQ-Super-Compression-Series-Release",
+                  "tag": "v1.5.13",
+                  "asset": "QQ-Super-Compression-Series-1.5.13-Windows-x64-Setup.exe",
+                  "auto_install": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "com.qingaudio.chainscope",
+      "name": "QQ ChainScope (Plugin Nurse)",
+      "description": "Audio comparison, loudness and tone matching, multi-track mix and masking analysis.",
+      "homepage": "https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release",
+      "channels": {
+        "stable": {
+          "version": "1.8.47",
+          "releasedAt": "2026-12-20T18:26:13Z",
+          "notes": "https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/tag/v1.8.47",
+          "artifacts": {
+            "darwin-universal": {
+              "size": 173271136,
+              "sha256": "0ee5cdaa69693fd856bf63f5a67de2186a792c694b90e9ea76dac87ab51309eb",
+              "kind": "pkg",
+              "install": {
+                "type": "package"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release",
+                  "tag": "v1.8.47",
+                  "asset": "QQ-ChainScope-1.8.47-macOS-Universal-Setup.pkg",
+                  "auto_install": true
+                }
+              ]
+            },
+            "windows-x64": {
+              "size": 32834224,
+              "sha256": "178c4a10c9cfdee5d8d78c3dfe025c2bb49129a121205d05411309ccf96d9938",
+              "kind": "exe",
+              "install": {
+                "type": "exe-silent",
+                "args": []
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release",
+                  "tag": "v1.8.47",
+                  "asset": "QQ-ChainScope-1.8.47-Windows-x64-Setup.exe",
+                  "auto_install": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

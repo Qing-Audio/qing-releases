@@ -1,0 +1,35 @@
+# qing-releases
+
+Public release catalog for **Qing Audio** products using the Vibe Access
+`git_release` releasing method (`hobbist` edition: anonymous public index
+pointing at GitHub Release assets with SHA-256 verification).
+
+## Files
+
+- `index.json` — Vibe Access v1 catalog index (`schemaVersion: 1`, `edition: "hobbist"`).
+  Every artifact references its GitHub Release via `sources[]` with
+  `"kind": "git_release"` and `"auto_install": true`, pinned by exact byte
+  `size` and lowercase hex `sha256`.
+- `.github/workflows/validate.yml` — CI workflow that validates `index.json`
+  on push and pull requests.
+
+## Included products
+
+| Product ID | Repository | Stable tag |
+| --- | --- | --- |
+| `com.qingaudio.qqmanager` | `Qing-Audio/QQManager-Release` | `v1.0.36` |
+| `com.qingaudio.qqhost` | `Qing-Audio/QQHost-Release` | `v1.5.26` |
+| `com.qingaudio.supercompression` | `Qing-Audio/QQ-Super-Compression-Series-Release` | `v1.5.13` |
+| `com.qingaudio.chainscope` | `Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release` | `v1.8.47` |
+
+## Updating a release
+
+1. Update the product's `channels.stable` entry (`version`, `releasedAt`, `notes`,
+   `artifacts.<platform>.size`, `sha256`, and `sources[].tag` / `asset`).
+2. Verify `sha256` matches the digest published on GitHub Releases (64-char
+   lowercase hex).
+3. Update `generatedAt` and commit/push.
+
+> Note: `exe-silent` entries currently have empty `args: []` placeholders.
+> Populate the exact silent-install flags for each Windows installer before
+> enabling unattended installs.
