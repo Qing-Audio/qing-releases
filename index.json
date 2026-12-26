@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "hobbist",
-  "generatedAt": "2026-12-26T17:06:20Z",
+  "generatedAt": "2026-12-26T18:27:00Z",
   "products": [
     {
       "id": "com.qingaudio.qqmanager",
@@ -329,6 +329,114 @@
                   "repo": "Qing-Audio/qq-daddy-slim-release",
                   "tag": "v0.1.0",
                   "asset": "QQ-Daddy-Slim-macOS-netinstall-x86_64.zip",
+                  "auto_install": true
+                }
+              ]
+            },
+            "windows-x64": {
+              "size": 80780,
+              "sha256": "c30069555ccd27150a8801d4d84d29fdf357bce874175ad402d1394ffda8c1e8",
+              "kind": "zip",
+              "install": {
+                "type": "archive"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/qq-daddy-slim-release",
+                  "tag": "v0.1.0",
+                  "asset": "QQ-Daddy-Slim-Windows-netinstall-x64.zip",
+                  "auto_install": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "com.qingaudio.qingaccess",
+      "name": "Qing Access",
+      "description": "Cross-platform Vibe Access catalog client for Qing Audio software.",
+      "homepage": "https://github.com/Qing-Audio/qing-access-release",
+      "channels": {
+        "rolling": {
+          "version": "0.1.0",
+          "releasedAt": "2026-12-26T12:32:36Z",
+          "notes": "https://github.com/Qing-Audio/qing-access-release/releases/tag/rolling",
+          "artifacts": {
+            "darwin-arm64": {
+              "size": 2572384,
+              "sha256": "ada1f1a56849ffb429426a68691b4df68b37afa4171a8fbebb5e44c704cbcd4d",
+              "kind": "dmg",
+              "install": {
+                "type": "app-bundle"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/qing-access-release",
+                  "tag": "rolling",
+                  "asset": "QingAccess-macOS-qt-arm64.dmg",
+                  "auto_install": true
+                }
+              ]
+            },
+            "windows-x64": {
+              "size": 23963152,
+              "sha256": "f64c279169f5429139ee698e0c508a01f59b0043f8b4f7696a1de03e2fe3ec8d",
+              "kind": "exe",
+              "install": {
+                "type": "exe-silent",
+                "args": [
+                  "/VERYSILENT",
+                  "/NORESTART"
+                ]
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/qing-access-release",
+                  "tag": "rolling",
+                  "asset": "QingAccess-0.1.0-Windows-x64-Setup.exe",
+                  "auto_install": true
+                }
+              ]
+            },
+            "windows-x64-portable-setup": {
+              "size": 23963017,
+              "sha256": "736140d4453e7eecfe040255bfe6d4cee9324815d8beb2e8f0caef5140777593",
+              "kind": "exe",
+              "install": {
+                "type": "exe-silent",
+                "args": [
+                  "/VERYSILENT",
+                  "/NORESTART"
+                ]
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/qing-access-release",
+                  "tag": "rolling",
+                  "asset": "QingAccess-0.1.0-Windows-x64-Portable-Setup.exe",
+                  "auto_install": true
+                }
+              ]
+            },
+            "windows-x64-portable": {
+              "size": 23963444,
+              "sha256": "2d95ad3f6de0b75f946a06cde92cd3add64609e3c7105bf33b419d7cf7f4e02a",
+              "kind": "exe",
+              "install": {
+                "type": "portable-exe"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/qing-access-release",
+                  "tag": "rolling",
+                  "asset": "QingAccess-0.1.0-Windows-x64-Portable.exe",
                   "auto_install": true
                 }
               ]

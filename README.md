@@ -22,6 +22,8 @@ pointing at GitHub Release assets with SHA-256 verification).
 | `com.qingaudio.supercompression` | `Qing-Audio/QQ-Super-Compression-Series-Release` | `v1.5.13` |
 | `com.qingaudio.chainscope` | `Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release` | `v1.8.47` |
 | `com.qingaudio.qqdaddy` | `Qing-Audio/QQ-Daddy-Release` | `v1.4.40` *(private repo; draft with assets)* |
+| `com.qingaudio.qqdaddy.slim` | `Qing-Audio/qq-daddy-slim-release` | `v0.1.0` *(macOS arm64/x64, Windows x64)* |
+| `com.qingaudio.qingaccess` | `Qing-Audio/qing-access-release` | `rolling` *(macOS arm64, Windows x64 setup/portable)* |
 
 > Note: `Qing-Audio/QQ-Daddy-Release` is currently private and releases newer
 > than `v1.4.40` (up to `v1.5.15`) have no uploaded GitHub Release assets.
