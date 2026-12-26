@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "hobbist",
-  "generatedAt": "2026-12-24T15:14:58Z",
+  "generatedAt": "2026-12-26T17:06:20Z",
   "products": [
     {
       "id": "com.qingaudio.qqmanager",
@@ -278,6 +278,57 @@
                   "repo": "Qing-Audio/QQ-Daddy-Release",
                   "tag": "v1.4.40",
                   "asset": "QQ-Daddy-Windows-x64-Plugin-1.4.38.zip",
+                  "auto_install": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "com.qingaudio.qqdaddy.slim",
+      "name": "QQ Daddy Slim",
+      "description": "Modular slim edition of QQ Daddy with CN-mirror-first netinstall, Tk slot manager, and live EN/zh-CN UI.",
+      "homepage": "https://github.com/Qing-Audio/qq-daddy-slim-release",
+      "channels": {
+        "stable": {
+          "version": "0.1.0",
+          "releasedAt": "2026-12-26T17:06:20Z",
+          "notes": "https://github.com/Qing-Audio/qq-daddy-slim-release/releases/tag/v0.1.0",
+          "artifacts": {
+            "darwin-arm64": {
+              "size": 70536,
+              "sha256": "4629adb5eb4ac784d08f820e9fddec4eba487338c07a06829f7edc4d3eefaac6",
+              "kind": "zip",
+              "install": {
+                "type": "app-bundle",
+                "name": "QQ Daddy Slim.app"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/qq-daddy-slim-release",
+                  "tag": "v0.1.0",
+                  "asset": "QQ-Daddy-Slim-macOS-netinstall-arm64.zip",
+                  "auto_install": true
+                }
+              ]
+            },
+            "darwin-x64": {
+              "size": 70549,
+              "sha256": "586cd1860efb3a9d62bbddeb19a970590cdcd77e0dcb412f4b09b2aba0a124e0",
+              "kind": "zip",
+              "install": {
+                "type": "app-bundle",
+                "name": "QQ Daddy Slim.app"
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/qq-daddy-slim-release",
+                  "tag": "v0.1.0",
+                  "asset": "QQ-Daddy-Slim-macOS-netinstall-x86_64.zip",
                   "auto_install": true
                 }
               ]
