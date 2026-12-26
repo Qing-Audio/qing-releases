@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "hobbist",
-  "generatedAt": "2026-12-26T18:27:00Z",
+  "generatedAt": "2026-12-26T18:34:00Z",
   "products": [
     {
       "id": "com.qingaudio.qqmanager",
@@ -334,6 +334,27 @@
               ]
             },
             "windows-x64": {
+              "size": 2125603,
+              "sha256": "4fda8a3c206d68e1c77c1e24f19192417c99f2acdc1b6dd6f8b1cf2d45c8e6ce",
+              "kind": "exe",
+              "install": {
+                "type": "exe-silent",
+                "args": [
+                  "/VERYSILENT",
+                  "/NORESTART"
+                ]
+              },
+              "sources": [
+                {
+                  "kind": "git_release",
+                  "repo": "Qing-Audio/qq-daddy-slim-release",
+                  "tag": "v0.1.0",
+                  "asset": "QQ-Daddy-Slim-0.1.0-Windows-x64-Setup.exe",
+                  "auto_install": true
+                }
+              ]
+            },
+            "windows-x64-netinstall": {
               "size": 80780,
               "sha256": "c30069555ccd27150a8801d4d84d29fdf357bce874175ad402d1394ffda8c1e8",
               "kind": "zip",
