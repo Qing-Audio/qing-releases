@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "hobbist",
-  "generatedAt": "2026-12-26T18:34:00Z",
+  "generatedAt": "2026-12-26T18:50:00Z",
   "products": [
     {
       "id": "com.qingaudio.qqmanager",
@@ -334,8 +334,8 @@
               ]
             },
             "windows-x64": {
-              "size": 2125603,
-              "sha256": "4fda8a3c206d68e1c77c1e24f19192417c99f2acdc1b6dd6f8b1cf2d45c8e6ce",
+              "size": 2201662,
+              "sha256": "60559114c5ec03d9a21a62014169ca460387352bc1795f5819abde9d84884d3f",
               "kind": "exe",
               "install": {
                 "type": "exe-silent",
